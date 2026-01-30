@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bansko – Ski Resort</title>
+    <link rel="stylesheet" href="bansko.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">🏔️ Bansko</div>
+        <nav class="nav">
+            <button class="home-btn" onclick="goHome()">Home</button>
+            <button class="book-btn" onclick="openBooking('Bansko')">Book now</button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="left">
+            <div class="main-image"></div>
+
+            <div class="card">
+                <h2>Ski Conditions</h2>
+                <p>
+                    Bansko offers long slopes, modern lifts, and excellent snow conditions
+                    throughout the season. Perfect for beginners and intermediate skiers.
+                </p>
+            </div>
+        </section>
+
+        <section class="right">
+            <div class="card">
+                <h2>Description</h2>
+                <p>
+                    Bansko is the most popular ski resort in Bulgaria, combining affordable
+                    prices with high‑quality skiing, cozy old town atmosphere, and lively après‑ski.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Facilities</h2>
+                <ul>
+                    <li>Modern gondola & lifts</li>
+                    <li>Affordable hotels & restaurants</li>
+                    <li>Ski schools & rentals</li>
+                    <li>Thermal spas nearby</li>
+                    <li>Nightlife & après‑ski</li>
+                </ul>
+            </div>
+        </section>
+
+
+
+        <section class="gallery">
+            <div class="img big img1"><span class="caption">Mountain view</span></div>
+            <div class="img img2"><span class="caption">Ski slopes</span></div>
+            <div class="img tall img3"><span class="caption">Gondola lift</span></div>
+            <div class="img img4"><span class="caption">Village at sunset</span></div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        © 2026 European Ski Resorts · Feel the Alps
+    </footer>
+
+    <!-- Booking modal -->
+    <div class="modal" id="bookingCenter">
+        <div class="booking-window">
+            <h2>Book Your Ski Pass</h2>
+
+            <label>Choose resort:</label>
+            <select id="resortSelect">
+                <option value="Bansko">Bansko</option>
+            </select>
+
+            <label>Choose pass type:</label>
+            <select id="passType">
+                <option value="standard">Standard Pass</option>
+                <option value="vip">VIP Pass</option>
+                <option value="family">Family Pass</option>
+            </select>
+
+            <label>Days:</label>
+            <input type="number" id="days" min="1" value="1" />
+
+            <label>Your level:</label>
+            <select id="level">
+                <option value="advanced">Advanced</option>
+            </select>
+
+            <div class="price-box">
+                <span>Total price:</span>
+                <strong id="totalPrice">0 €</strong>
+            </div>
+
+            <button class="confirm-btn" onclick="confirmBooking()">
+                Confirm Booking
+            </button>
+            <button class="close-btn" onclick="closeBookingCenter()">Close</button>
+        </div>
+    </div>
+
+    <script src="bansko.js"></script>
+</body>
+
+</html>
